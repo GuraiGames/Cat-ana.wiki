@@ -109,6 +109,7 @@ struct GoodStruct;
 It's important not to use classes when we don't need any variable private or any type of inheritance.
 Also, name variables on structs and classes should be placed **at the same distance**.
 
+```C#
 class GoodClass
 {
    private int         i = 0;

@@ -33,4 +33,4 @@ public class Script : MonoBehaviour
     public Vector3    nice_vector3 = new Vector3(0, 0, 0);
 }
 ```
-Info about serialize field: https://forum.unity3d.com/threads/when-to-use-serializefield-and-why.184687/
+Info about **serialize field** [here](https://forum.unity3d.com/threads/when-to-use-serializefield-and-why.184687).
